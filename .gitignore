@@ -1,0 +1,11 @@
+.env
+.env.*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+__pycache__/
+*.pyc
+.venv/
+private/
+backups/
