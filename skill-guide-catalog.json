@@ -1,0 +1,1312 @@
+[
+  {
+    "track": "cna",
+    "key": "handwashing",
+    "title": "Handwashing",
+    "number": 1,
+    "page": 16,
+    "diagram": "hands",
+    "steps": [
+      "Greet the client by name and introduce yourself. Arrange soap and paper towels within reach.",
+      "Turn on the water; wet both hands and wrists thoroughly.",
+      "Apply soap and rub palms, backs of hands, fingers, thumbs, and wrists. Keep hands below elbows and fingertips pointing down.",
+      "Continue friction for at least 20 seconds. Rub fingertips against the opposite palm to clean around the nails.",
+      "Rinse every washed surface with fingertips still down. Keep hands away from the sink interior.",
+      "Dry with clean paper towels, starting at the fingertips and moving toward the wrists. Discard the used towels.",
+      "Use a fresh dry towel to turn off the faucet, or the available knee/foot control. Dispose of the towel.",
+      "Finish with clean hands; avoid touching the sink, faucet, dispenser, or trash."
+    ],
+    "focus": [
+      "Wet + soap",
+      "Rub for 20 seconds",
+      "Rinse down; dry; protect clean hands"
+    ],
+    "safety": "Gloves never replace hand hygiene. If clean hands touch a contaminated surface, correct the contamination.",
+    "supplies": "Running water, soap, paper towels, waste container",
+    "exam": true
+  },
+  {
+    "track": "cna",
+    "key": "stocking",
+    "title": "Apply One Knee-High Elastic Stocking",
+    "number": 2,
+    "page": 16,
+    "diagram": "stocking",
+    "steps": [
+      "Explain the task and provide privacy. Check that this stocking and leg are specified in the care plan.",
+      "Position the client lying on their back. Set the bed at a comfortable working height for care.",
+      "Turn the stocking inside out down to the heel pocket.",
+      "Support the foot and guide the stocking over the toes, foot, and heel without forcing the joints.",
+      "Check that the heel pocket and any toe opening align with the stocking design.",
+      "Ease the stocking up the leg, smoothing as you go. Do not leave twists, wrinkles, or a rolled tight band.",
+      "Check comfort and the finished fit. For a mannequin, follow the evaluator’s instructions about describing the wrinkle-free finish.",
+      "Return the bed to its low position and place the call signal within reach."
+    ],
+    "focus": [
+      "Turn to the heel",
+      "Align toe + heel",
+      "Smooth without twists"
+    ],
+    "safety": "Do not force a painful joint or apply an unassigned compression product. Report skin, circulation, or comfort concerns.",
+    "supplies": "Assigned knee-high elastic stocking, privacy screen",
+    "exam": true
+  },
+  {
+    "track": "cna",
+    "key": "walking",
+    "title": "Ambulate Using a Transfer Belt",
+    "number": 3,
+    "page": "16–17",
+    "diagram": "walking",
+    "steps": [
+      "Explain the walk, provide privacy, and verify that the client can perform this assigned transfer and walking method.",
+      "Before standing, apply non-skid footwear, lower the bed to a safe transfer height, and check or lock bed wheels.",
+      "Help the client sit with both feet flat on the floor. Check how they feel before proceeding.",
+      "Fit the transfer belt securely around the waist over clothing or a gown.",
+      "Explain how the client will help and agree on a cue, such as counting to three. Face the client with the taught stable stance.",
+      "On the cue, assist standing using an upward grasp on both sides of the belt and the taught knee-to-knee or toe-to-toe stabilization.",
+      "Walk slightly behind and to one side while holding the belt. The CNA test walk is 10 feet.",
+      "Help the client back to the bed and a safe seated/resting position. Remove the belt.",
+      "Leave the bed low and the call signal within reach. Perform hand hygiene."
+    ],
+    "focus": [
+      "Shoes + feet flat",
+      "Cue; assist with the belt",
+      "Walk beside and slightly behind"
+    ],
+    "safety": "Stop for dizziness, pain, new weakness, or unsafe balance. A belt is not a substitute for the prescribed lift, extra helper, or individualized transfer plan.",
+    "supplies": "Transfer belt, non-skid footwear, clear walking route",
+    "exam": true
+  },
+  {
+    "track": "cna",
+    "key": "bedpan",
+    "title": "Assist with Use of a Bedpan",
+    "number": 4,
+    "page": "17–18",
+    "diagram": "bedpan",
+    "steps": [
+      "Explain care and provide privacy. Prepare the bedpan, tissue, hand wipe, and gloves.",
+      "Lower the head of the bed before placing the bedpan. Set a safe working height and put on clean gloves.",
+      "Position the bedpan correctly beneath the buttocks using the taught assistance technique; keep the client covered.",
+      "Remove gloves safely and clean your hands. Raise the head of the bed once the bedpan is in place.",
+      "Place tissue, a hand wipe, and the call signal within reach. Explain use of the wipe and ask the client to call when finished.",
+      "Lower the bed before stepping away. Follow the client’s supervision needs.",
+      "On return, put on new gloves, lower the head of the bed, and adjust the working height before removing the bedpan.",
+      "Remove the bedpan while minimizing exposure. Assist with hygiene as needed under the care plan.",
+      "Empty the contents into the toilet, rinse the bedpan, pour rinse water into the toilet, and place it in the designated dirty supply area.",
+      "Remove gloves without contamination and wash hands. Leave the client comfortable, bed low, and call signal accessible."
+    ],
+    "focus": [
+      "Lower head before placement",
+      "Tissue + wipe + call signal",
+      "New gloves before removal"
+    ],
+    "safety": "Do not leave a client alone if their care needs require supervision. Raise the head only after correct placement.",
+    "supplies": "Bedpan, gloves, tissue, hand wipe, privacy supplies",
+    "exam": true
+  },
+  {
+    "track": "cna",
+    "key": "dentures",
+    "title": "Clean Upper and Lower Dentures",
+    "number": 5,
+    "page": 18,
+    "diagram": "dentures",
+    "steps": [
+      "Prepare the denture cup, brush, denture cleaning product, and sink protection. Perform hand hygiene and put on gloves before handling dentures.",
+      "Line the sink or partially fill it with water before holding dentures over it, so a dropped denture is protected.",
+      "Rinse dentures under running water at a moderate temperature.",
+      "Apply the taught denture cleaning product to the brush and brush every surface gently.",
+      "Rinse away the cleaning product from all surfaces.",
+      "Rinse the denture cup and lid. Store dentures in the cup with the instructed moderate-temperature water or solution; replace the lid.",
+      "Rinse the brush and place it in its designated clean container. Keep dentures and brush from contaminated surfaces.",
+      "Dispose of the sink liner or drain the sink as appropriate. Remove gloves safely and wash hands."
+    ],
+    "focus": [
+      "Protect against drops",
+      "Brush every surface",
+      "Rinse + covered storage"
+    ],
+    "safety": "Avoid hot water and unapproved cleaning products. Dentures are fragile and should not rest on an unprotected sink surface.",
+    "supplies": "Dentures, denture brush, denture cleaning product, cup and lid, sink liner, gloves",
+    "exam": true
+  },
+  {
+    "track": "cna",
+    "key": "pulse",
+    "title": "Count and Record Radial Pulse",
+    "number": 6,
+    "page": 18,
+    "diagram": "pulse",
+    "steps": [
+      "Explain the measurement and help the client rest in a comfortable position.",
+      "Support the wrist and place your fingertips on its thumb side to locate the radial pulse. Do not use your thumb to count.",
+      "Using the watch, count beats for one full minute.",
+      "Leave the call signal within reach.",
+      "Wash your hands before recording the measurement.",
+      "Record the actual count in beats per minute. The handbook’s test comparison range is within 4 beats of the evaluator.",
+      "Report concerning changes under the care plan; do not diagnose the cause."
+    ],
+    "focus": [
+      "Fingertips at thumb-side wrist",
+      "Count a full 60 seconds",
+      "Record beats per minute"
+    ],
+    "safety": "Do not invent a reading if you cannot feel the pulse. Ask for guidance and report concerns.",
+    "supplies": "Watch with seconds display, measurement recording sheet, pen",
+    "exam": true
+  },
+  {
+    "track": "cna",
+    "key": "respirations",
+    "title": "Count and Record Respirations",
+    "number": 7,
+    "page": 18,
+    "diagram": "respirations",
+    "steps": [
+      "Explain the measurement for the testing situation and position the client comfortably.",
+      "Observe the rise and fall of the chest or abdomen. One rise-and-fall cycle is one breath.",
+      "Count complete breaths for one full minute without asking the client to deliberately change their breathing.",
+      "Observe effort and any concerning breathing changes as well as the rate.",
+      "Leave the call signal within reach and wash hands before recording.",
+      "Record the count in breaths per minute. The test comparison range is within 2 breaths of the evaluator.",
+      "Promptly report breathing concerns. Activate emergency help for a breathing emergency according to your training."
+    ],
+    "focus": [
+      "One rise + fall = one breath",
+      "Observe for 60 seconds",
+      "Record breaths per minute"
+    ],
+    "safety": "Counting is not a reason to delay emergency help when a person is struggling to breathe.",
+    "supplies": "Watch with seconds display, recording sheet, pen",
+    "exam": true
+  },
+  {
+    "track": "cna",
+    "key": "ppe",
+    "title": "Don and Remove PPE: Gown and Gloves",
+    "number": 8,
+    "page": 19,
+    "diagram": "ppe",
+    "steps": [
+      "Prepare the gown and gloves and perform hand hygiene. Unfold the gown with its opening facing the back.",
+      "Put both arms through the sleeves, then fasten the neck opening.",
+      "Secure the waist so the gown covers the back of clothing as much as its design allows.",
+      "Put on gloves with the glove cuffs covering the gown cuffs.",
+      "To remove gloves, grasp the outside of one glove with the other gloved hand and peel it away.",
+      "Slide bare fingers beneath the remaining glove cuff and peel it inside out, keeping contaminated material contained. Dispose of gloves.",
+      "Unfasten the gown’s waist and neck. Remove it by touching the inside rather than the contaminated outer surface.",
+      "Keep it away from your clothing and the floor, turn the outside inward, and place it in the designated container.",
+      "Wash hands after removal. In actual care, select all PPE required by the task and precautions, not only the items in this test skill."
+    ],
+    "focus": [
+      "Gown secured first",
+      "Glove cuffs cover gown cuffs",
+      "Contain contamination; wash hands"
+    ],
+    "safety": "Avoid touching the contaminated gown exterior with bare hands. Workplace isolation precautions may require additional PPE.",
+    "supplies": "Gown, correctly sized gloves, designated disposal container",
+    "exam": true
+  },
+  {
+    "track": "cna",
+    "key": "dressing",
+    "title": "Dress a Client with an Affected Arm",
+    "number": 9,
+    "page": 19,
+    "diagram": "dressing",
+    "steps": [
+      "Explain dressing, provide privacy, and ask which shirt the client would like to wear.",
+      "Keep the chest covered and use a comfortable bed working height.",
+      "For the CNA scenario, remove the gown from the left unaffected arm first, then the right affected arm.",
+      "Place the used gown in the soiled linen container before putting on the clean shirt.",
+      "Dress the right affected arm first, easing that sleeve over the arm while supporting it.",
+      "Then guide the shirt over the unaffected arm and arrange the garment without pulling or overextending joints.",
+      "Check that clothing is in place, comfortable, and preserves dignity.",
+      "Leave bed low and call signal within reach; wash hands."
+    ],
+    "focus": [
+      "Undress strong side first",
+      "Dress weak side first",
+      "Support; never pull the arm"
+    ],
+    "safety": "The test scenario specifies right-arm weakness. In care, follow the actual affected side and movement restrictions.",
+    "supplies": "Client’s chosen clean shirt, linen container, privacy supplies",
+    "exam": true
+  },
+  {
+    "track": "cna",
+    "key": "feeding",
+    "title": "Feed a Client Who Cannot Feed Themself",
+    "number": 10,
+    "page": 20,
+    "diagram": "feeding",
+    "steps": [
+      "Explain the meal. Check the assigned diet, allergies, texture, and fluid instructions before assisting.",
+      "Check the tray’s name card and ask the client to state their name. Position them upright at 75–90 degrees before feeding.",
+      "Place the tray where the client can see it and clean the client’s hands.",
+      "Sit facing the client. Describe the foods and drink, then ask what they would like first.",
+      "Offer a small spoonful, identify it, and allow swallowing before another bite. For the test, offer a bite of each food type.",
+      "Offer the beverage at least once and ask whether the client is ready for the next bite or sip.",
+      "Observe tolerance; stop for unsafe swallowing and obtain appropriate help.",
+      "Clean the mouth area and hands when finished, then remove the tray.",
+      "Leave the client upright at 75–90 degrees with the call signal accessible; wash hands."
+    ],
+    "focus": [
+      "Upright before feeding",
+      "Small bite; wait for swallowing",
+      "Remain upright afterward"
+    ],
+    "safety": "Never force feeding or independently change food or fluid texture. Follow emergency procedures for choking.",
+    "supplies": "Correct labeled meal tray, spoon, approved beverage, hand wipes, chair",
+    "exam": true
+  },
+  {
+    "track": "cna",
+    "key": "bed-bath",
+    "title": "Give a Modified Bed Bath",
+    "number": 11,
+    "page": "20–21",
+    "diagram": "bath",
+    "steps": [
+      "Explain the face-and-one-arm bath and provide privacy. Remove the gown to the linen container while keeping the chest and lower body covered.",
+      "Check water temperature yourself and ask the client to confirm comfort. Adjust working height and put on gloves before washing.",
+      "Wash the eyes with a wet soap-free cloth, moving from inner to outer corner with a clean cloth area for each stroke. Continue with the face.",
+      "Dry the face gently with a clean dry cloth.",
+      "Uncover one arm and place a towel under it. Keep the rest of the body covered.",
+      "Put soap on a wet washcloth; wash fingers, nails, hand, arm, and underarm.",
+      "Rinse and dry those same areas. Support the limb and avoid forcing joints.",
+      "Put a clean gown on the client.",
+      "Empty, rinse, and dry the basin; put it in the designated dirty supply area. Place used linen in its container without touching your clothing.",
+      "Remove gloves safely, wash hands, and leave the bed low with the call signal accessible."
+    ],
+    "focus": [
+      "Eyes: inner → outer; no soap",
+      "One arm, hand + underarm",
+      "Rinse; dry; clean gown"
+    ],
+    "safety": "This is the CNA modified bath, not the HCA full bed-bath training procedure. Verify water comfort throughout.",
+    "supplies": "Basin, comfortable water, soap, washcloths, towels, gloves, clean gown, linen container",
+    "exam": true
+  },
+  {
+    "track": "cna",
+    "key": "urine-output",
+    "title": "Measure and Record Urinary Output",
+    "number": 13,
+    "page": 21,
+    "diagram": "urine",
+    "steps": [
+      "Put on clean gloves before handling the bedpan and prepare the graduated measuring container.",
+      "Pour urine into the measuring container without splashing or spilling.",
+      "Rinse the bedpan and empty its rinse water into the toilet.",
+      "Set the measuring container on a flat surface and read it at eye level. In this test, a reading between marks is rounded up to the nearest 25 mL/cc.",
+      "After reading the amount, empty the urine into the toilet.",
+      "Rinse the measuring container and pour rinse water into the toilet.",
+      "Remove gloves without contaminating yourself and wash hands before documenting.",
+      "Record the amount and units. The test comparison range is within 25 mL/cc of the evaluator’s reading."
+    ],
+    "focus": [
+      "Pour without splashing",
+      "Flat surface; eye-level reading",
+      "Record mL/cc"
+    ],
+    "safety": "Use the actual care setting’s measurement and documentation protocol outside the exam. Do not guess or record an amount before measuring.",
+    "supplies": "Bedpan with simulated urine, graduated container, gloves, recording sheet",
+    "exam": true
+  },
+  {
+    "track": "cna",
+    "key": "weight",
+    "title": "Measure and Record Ambulatory Weight",
+    "number": 14,
+    "page": 21,
+    "diagram": "weight",
+    "steps": [
+      "Explain the measurement and check that the client can use the scale safely.",
+      "Ensure non-skid footwear before walking to the scale.",
+      "Set the scale to zero before the client steps onto it. Know how to use both standing and non-digital scales supplied by the program.",
+      "Ask the client to step onto the center of the scale and obtain the displayed/balanced weight.",
+      "Help the client step off safely according to their assistance needs.",
+      "Wash hands before recording.",
+      "Document the weight and whether the unit is pounds or kilograms. The test comparison range is within 2 lb or 0.9 kg of the evaluator."
+    ],
+    "focus": [
+      "Zero the scale",
+      "Stand at its center",
+      "Write the value + unit"
+    ],
+    "safety": "Do not place an unsafe or non-ambulatory client on a standing scale. Use their prescribed equipment and assistance.",
+    "supplies": "Scale, non-skid footwear, recording sheet, pen",
+    "exam": true
+  },
+  {
+    "track": "cna",
+    "key": "knee-ankle-rom",
+    "title": "Passive ROM: One Knee and One Ankle",
+    "number": 15,
+    "page": "21–22",
+    "diagram": "leg-rom",
+    "steps": [
+      "Explain the exercises and provide privacy. Check the assigned movement plan and restrictions.",
+      "Position the client on their back; ask them to tell you immediately if movement hurts. Adjust the bed for safe work.",
+      "Support the leg at both the knee and ankle.",
+      "Slowly bend the knee and return the leg toward its usual straight position. Perform at least 3 repetitions unless pain occurs.",
+      "For the ankle, support the foot and ankle close to the bed.",
+      "Move the toes toward the head for dorsiflexion, then point them downward for plantar flexion. Perform at least 3 repetitions unless pain occurs.",
+      "Make every movement slow, smooth, and gentle; stop if the client reports pain. Never force a joint.",
+      "Leave the bed low and call signal within reach; wash hands."
+    ],
+    "focus": [
+      "Support knee + ankle",
+      "Bend → straighten",
+      "Toes up → toes down"
+    ],
+    "safety": "These are assigned passive movements, not a new exercise prescription. Pain means stop and report, even before 3 repetitions are finished.",
+    "supplies": "Bed, privacy screen, assigned movement instructions",
+    "exam": true
+  },
+  {
+    "track": "cna",
+    "key": "shoulder-rom",
+    "title": "Passive ROM: One Shoulder",
+    "number": 16,
+    "page": 22,
+    "diagram": "arm-rom",
+    "steps": [
+      "Explain the exercises, provide privacy, and check movement restrictions.",
+      "Ask the client to report pain during movement and set a comfortable working bed height.",
+      "Support the arm at the elbow and wrist throughout each movement.",
+      "Guide the straightened arm from the side upward toward the head to ear level, then back to the side. Repeat at least 3 times unless pain occurs.",
+      "Guide the arm away from the side to shoulder level, then back to the side. Repeat at least 3 times unless pain occurs.",
+      "Move slowly, smoothly, and gently. Stop if pain is reported; do not force the available range.",
+      "Leave bed low and call signal within reach, then wash hands."
+    ],
+    "focus": [
+      "Support elbow + wrist",
+      "Raise toward head → return",
+      "Out to shoulder level → return"
+    ],
+    "safety": "The CNA checklist has these two movement patterns. The HCA shoulder guide includes a separate rotation movement.",
+    "supplies": "Bed, privacy supplies, assigned movement instructions",
+    "exam": true
+  },
+  {
+    "track": "cna",
+    "key": "side-position",
+    "title": "Position a Client on Their Side",
+    "number": 17,
+    "page": "22–23",
+    "diagram": "position",
+    "steps": [
+      "Explain repositioning and provide privacy. Check restrictions and required assistance.",
+      "Lower the head of the bed and adjust working height. For the CNA test sequence, raise the rail on the side toward which the client will turn.",
+      "Assist a slow roll toward the protected side using the taught technique.",
+      "Place or adjust a pillow under the head.",
+      "Reposition the lower arm and shoulder so they are not trapped under the body.",
+      "Support the upper arm with a pillow or other approved support.",
+      "Place support behind the back and between the legs, with the top knee bent and knee and ankle supported.",
+      "Check alignment and comfort; leave bed low and the call signal accessible. Wash hands."
+    ],
+    "focus": [
+      "Slow supported roll",
+      "Head + back + upper arm supported",
+      "Separate knees + ankles"
+    ],
+    "safety": "The rail instruction belongs to the CNA test setup. In care, follow the individual rail/restraint policy and transfer plan; do not automatically use rails for every client.",
+    "supplies": "Pillows/support devices, bed, privacy supplies",
+    "exam": true
+  },
+  {
+    "track": "cna",
+    "key": "catheter",
+    "title": "Catheter Care for a Female Client",
+    "number": 18,
+    "page": 23,
+    "diagram": "catheter",
+    "steps": [
+      "Explain routine care, provide privacy, and verify that it is assigned. Check water temperature and ask about comfort.",
+      "Adjust bed working height, put on gloves, and place a linen protector under the perineal area and buttocks.",
+      "Expose only the required area between hip and knee. Apply soap to a wet washcloth.",
+      "Hold the catheter close to the body opening without pulling. Wash at least 4 inches away from the opening, using one direction and a fresh cloth area for each stroke.",
+      "Using a clean cloth, rinse that same length away from the opening, again holding the catheter and using clean areas for each stroke.",
+      "Dry the cleaned catheter away from the opening while keeping it supported. Prevent wet skin or bedding and restore covering.",
+      "Empty, rinse, and dry the basin and place it in the designated dirty supply area. Dispose of used linen and the protector appropriately.",
+      "Avoid contact between dirty linen and your clothing. Remove gloves safely and wash hands.",
+      "Leave bed low and call signal within reach. In care, also maintain unobstructed tubing and the prescribed drainage setup."
+    ],
+    "focus": [
+      "Hold near opening; no tugging",
+      "Clean away for at least 4 inches",
+      "Rinse away; dry; cover"
+    ],
+    "safety": "This is care of an already inserted catheter, not insertion. Do not disconnect, irrigate, remove, or change the system without proper authorization.",
+    "supplies": "Gloves, basin, soap, clean cloths, towel, linen protector, privacy supplies",
+    "exam": true
+  },
+  {
+    "track": "cna",
+    "key": "foot-care",
+    "title": "Provide Foot Care on One Foot",
+    "number": 19,
+    "page": "23–24",
+    "diagram": "foot",
+    "steps": [
+      "Explain care, provide privacy, check the care plan, and confirm water temperature is safe and comfortable.",
+      "Place the basin on a protective barrier in a comfortable position. If using a bed, adjust working height. Put on gloves.",
+      "Place the bare foot in the water while supporting the ankle and foot.",
+      "Apply soap to a wet cloth; lift and wash the whole foot, including between the toes.",
+      "Rinse all washed areas, including between the toes.",
+      "Dry thoroughly with a clean dry cloth, including between toes.",
+      "Apply lotion to top and bottom of the foot, avoiding between the toes; remove excess. Support the foot gently throughout.",
+      "Empty, rinse, and dry the basin and move it to the designated dirty area. Place used linen in its container.",
+      "Remove gloves safely, wash hands, and leave bed low/call signal accessible."
+    ],
+    "focus": [
+      "Support foot + ankle",
+      "Wash; rinse; dry between toes",
+      "Lotion outside toe spaces"
+    ],
+    "safety": "The CNA foot-care test does not include nail cutting or filing. Follow restrictions for diabetes, impaired circulation, skin wounds, or pain.",
+    "supplies": "Basin, barrier, soap, cloths, towel, lotion, gloves",
+    "exam": true
+  },
+  {
+    "track": "cna",
+    "key": "mouth-care",
+    "title": "Provide Mouth Care",
+    "number": 20,
+    "page": 24,
+    "diagram": "oral",
+    "steps": [
+      "Explain care and provide privacy. Check the plan and ability to rinse safely.",
+      "Position the client upright at 75–90 degrees before care. Adjust working height; if sitting on the bed edge, ensure feet are supported on the floor.",
+      "Put on clean gloves and cover the chest with a towel.",
+      "Prepare the cup of water; moisten the brush and apply toothpaste.",
+      "Gently brush all tooth surfaces and the tongue, maintaining clean placement of the brush.",
+      "Hold the emesis basin near the chin while the client rinses.",
+      "Wipe the mouth and remove the clothing protector. Place used linen in its container.",
+      "Rinse the brush; empty, rinse, and dry the basin.",
+      "Remove gloves safely, wash hands, and leave the call signal accessible and bed low."
+    ],
+    "focus": [
+      "Upright before care",
+      "Gentle brushing; all surfaces",
+      "Hold basin for rinsing"
+    ],
+    "safety": "Do not use this rinse routine for an unconscious person or someone whose plan requires a different aspiration-safe method. Report pain, bleeding, or sores.",
+    "supplies": "Toothbrush, toothpaste, water cup, emesis basin, towel, gloves",
+    "exam": true
+  },
+  {
+    "track": "cna",
+    "key": "perineal",
+    "title": "Perineal Care for a Female Client",
+    "number": 21,
+    "page": 25,
+    "diagram": "perineal",
+    "steps": [
+      "Explain care, provide privacy, and verify water comfort. Adjust bed working height.",
+      "Put on gloves, protect the sheet beneath the perineal area and buttocks, and expose only the required area between hips and knees.",
+      "Apply soap to a wet washcloth. Wash the genital area from front to back with a fresh cloth area for every stroke.",
+      "Use a clean wet cloth to rinse from front to back, again changing the cloth area for every stroke.",
+      "Dry the genital area from front to back with a clean dry cloth.",
+      "Assist turning safely onto the side after genital care. Wash the rectal area front to back with fresh cloth areas.",
+      "Rinse the rectal area front to back with clean cloth areas and dry in that direction.",
+      "Reposition, cover, and leave the client dry and comfortable.",
+      "Empty, rinse, and dry the basin; place it in the dirty supply area. Dispose of linen/protector without contaminating clothing.",
+      "Remove gloves safely and wash hands. Leave bed low and call signal accessible."
+    ],
+    "focus": [
+      "Front → back",
+      "Fresh cloth area each stroke",
+      "Genital area before rectal area"
+    ],
+    "safety": "Protect privacy throughout; never wipe from the rectal area back toward the urethral/genital area. Follow the actual client’s care plan.",
+    "supplies": "Gloves, soap, basin, clean cloths, towel, linen protector, privacy supplies",
+    "exam": true
+  },
+  {
+    "track": "cna",
+    "key": "wheelchair-transfer",
+    "title": "Transfer from Bed to Wheelchair Using a Belt",
+    "number": 22,
+    "page": "25–26",
+    "diagram": "transfer",
+    "steps": [
+      "Explain the transfer, provide privacy, and verify ability to bear weight and the prescribed method.",
+      "Place the wheelchair alongside the bed for the taught transfer. Lock wheelchair wheels and clear footrests from the transfer path.",
+      "Set bed to a safe transfer height and check or lock bed wheels before standing.",
+      "Assist sitting with feet flat on the floor and appropriate shoes on.",
+      "Apply the belt securely over clothing and explain the agreed standing cue and the client’s part.",
+      "Face the client with the taught stable stance. On the cue, assist standing with an upward grasp on both belt sides and taught leg stabilization.",
+      "Help the client turn so the backs of their legs are against the wheelchair; guide a controlled lowering into the seat.",
+      "Position hips toward the chair back and remove the belt.",
+      "Place feet on footrests, check posture and comfort, and put the call signal within reach. Wash hands."
+    ],
+    "focus": [
+      "Lock wheels; clear footrests",
+      "Belt + cue + supported stand",
+      "Turn; lower; support feet"
+    ],
+    "safety": "A manual belt transfer is for the stated test scenario. In care, use the assigned lift/assistance if the client cannot transfer safely this way.",
+    "supplies": "Wheelchair, transfer belt, shoes, bed, privacy supplies",
+    "exam": true
+  },
+  {
+    "track": "cna",
+    "key": "blood-pressure",
+    "title": "Measure and Record Manual Blood Pressure",
+    "number": 23,
+    "page": 26,
+    "diagram": "bp",
+    "steps": [
+      "Explain the measurement. Clean the stethoscope diaphragm/bell and earpieces with alcohol before use.",
+      "Position the client comfortably lying, or sitting with legs uncrossed and feet on the floor. Expose the upper arm and support it with palm up.",
+      "Use the appropriate cuff. Locate the brachial artery inside the elbow and place the cuff snugly with its marker over that artery.",
+      "Place the stethoscope earpieces in your ears and the diaphragm/bell over the brachial artery site.",
+      "For this CNA test checklist, inflate to 160–180 mmHg. If a beat is heard immediately as deflation starts, fully deflate and reinflate to no more than 200 mmHg.",
+      "Deflate slowly. Note the first sound for systolic and the last sound for diastolic. If rounding is needed in this test, round up to the nearest 2 mmHg.",
+      "Remove the cuff, leave the call signal accessible, and wash hands before recording.",
+      "Record both values in mmHg. The handbook’s test comparison range is within 8 mmHg for each value."
+    ],
+    "focus": [
+      "Cuff marker over brachial artery",
+      "Listen while deflating slowly",
+      "First = systolic; last = diastolic"
+    ],
+    "safety": "Inflation numbers here describe the Washington exam checklist, not a universal clinical protocol. Use the taught clinical method and report an uncertain or concerning reading.",
+    "supplies": "Manual cuff and gauge, stethoscope, alcohol wipes, recording sheet",
+    "exam": true
+  },
+  {
+    "track": "hca",
+    "key": "common-care",
+    "title": "Common Care Practices",
+    "number": null,
+    "page": 1,
+    "diagram": "common",
+    "steps": [
+      "Introduce yourself and acknowledge the client as an individual before care.",
+      "Check the plan, assistance needs, and precautions. Gather the required supplies.",
+      "Use hand hygiene, standard precautions, and the indicated PPE throughout the task.",
+      "Respect the client’s choices, privacy, independence, and social needs while explaining care.",
+      "Keep the client safe and comfortable, observe changes, and respond through the appropriate care channel.",
+      "At completion, put commonly used items and access to help within reach.",
+      "Clean and store equipment, perform hand hygiene, and document/report the assigned care."
+    ],
+    "focus": [
+      "Introduce + explain",
+      "Rights; safety; infection control",
+      "Comfort + items within reach"
+    ],
+    "safety": "Prometric evaluates these practices across every skill and scores them separately.",
+    "supplies": "Care plan, task supplies, needed PPE",
+    "exam": true
+  },
+  {
+    "track": "hca",
+    "key": "communication",
+    "title": "Communication and Client Rights",
+    "number": null,
+    "page": 1,
+    "diagram": "communication",
+    "steps": [
+      "Explain what you plan to do before beginning.",
+      "Use clear, calm, respectful words and the client’s preferred communication approach.",
+      "Listen and give time for a response; clarify understanding without rushing.",
+      "Ask about preferences and encourage participation within the plan.",
+      "Observe and report changes rather than interpreting them as a diagnosis.",
+      "Protect privacy before, during, and after care, including conversations and records."
+    ],
+    "focus": [
+      "Explain",
+      "Listen + support choices",
+      "Protect privacy"
+    ],
+    "safety": "These are care practices used throughout training, not a separate randomly assigned exam procedure.",
+    "supplies": "Private space, appropriate communication aids",
+    "exam": false
+  },
+  {
+    "track": "hca",
+    "key": "swipes",
+    "title": "S.W.I.P.E.S. Care Preparation",
+    "number": null,
+    "page": 1,
+    "diagram": "swipes",
+    "steps": [
+      "S — Supplies: collect everything needed before starting.",
+      "W — Wash: perform hand hygiene before contact with the client.",
+      "I — Identify: introduce yourself to the client.",
+      "P — Privacy: use a door, curtain, or screen and preserve covering.",
+      "E — Explain: describe the care and invite participation.",
+      "S — Scan: finish by checking comfort, safety, equipment, and items within reach."
+    ],
+    "focus": [
+      "Supplies + wash",
+      "Identify + privacy + explain",
+      "Scan before leaving"
+    ],
+    "safety": "S.W.I.P.E.S. is the DSHS care memory aid. It does not replace task-specific preparation or precautions.",
+    "supplies": "Care plan, task supplies, hand hygiene supplies",
+    "exam": false
+  },
+  {
+    "track": "hca",
+    "key": "handwashing",
+    "title": "Handwashing",
+    "number": null,
+    "page": 1,
+    "diagram": "hands",
+    "steps": [
+      "Arrange soap and towels within easy reach. Use S.W.I.P.E.S. and explain care.",
+      "Turn on warm water and wet both hands and wrists thoroughly.",
+      "Apply soap and use friction on all finger, hand, and wrist surfaces for at least 20 seconds, keeping fingertips down.",
+      "Rinse hands and wrists thoroughly without touching contaminated surfaces.",
+      "Dry with clean paper towels, starting at fingertips and moving toward wrists.",
+      "Use a clean dry towel or clean dry area of a towel to shut off the faucet.",
+      "Dispose of towels and avoid touching the faucet, dispenser, or waste container with clean hands."
+    ],
+    "focus": [
+      "Wet + soap",
+      "Rub for 20 seconds",
+      "Rinse down; dry; protect clean hands"
+    ],
+    "safety": "Prometric expects handwashing at the beginning without prompting, as well as appropriate hygiene during care. Gloves do not replace it.",
+    "supplies": "Running water, soap, paper towels, waste container",
+    "exam": true
+  },
+  {
+    "track": "hca",
+    "key": "put-on-gloves",
+    "title": "Put On Gloves",
+    "number": null,
+    "page": 2,
+    "diagram": "gloves",
+    "steps": [
+      "Use S.W.I.P.E.S., communication, client rights, and common care practices.",
+      "Wash hands before touching the clean gloves.",
+      "Check both gloves for holes or deterioration and choose a suitable size.",
+      "Hold the first glove by its cuff and ease it onto the hand.",
+      "Apply the second glove by its cuff.",
+      "Check a snug comfortable fit over each finger; replace damaged gloves."
+    ],
+    "focus": [
+      "Clean hands",
+      "Check condition",
+      "Apply by the cuffs"
+    ],
+    "safety": "Use gloves for the indicated task and change them when required. Gloves are not worn across unrelated clean and dirty tasks.",
+    "supplies": "Correctly sized single-use gloves",
+    "exam": false
+  },
+  {
+    "track": "hca",
+    "key": "take-off-gloves",
+    "title": "Take Off Gloves",
+    "number": null,
+    "page": 2,
+    "diagram": "gloves",
+    "steps": [
+      "With one gloved hand, pinch the outside of the other glove near the cuff.",
+      "Peel that glove down and off so it turns inside out.",
+      "Keep the removed glove held in the still-gloved hand.",
+      "Slide bare fingers under the second glove cuff, touching the clean inside rather than its contaminated outside.",
+      "Peel the second glove inside out over the first glove, enclosing it.",
+      "Dispose of the gloves in the designated container and wash hands."
+    ],
+    "focus": [
+      "Gloved hand touches outside",
+      "Bare fingers slide inside cuff",
+      "Contain; discard; wash"
+    ],
+    "safety": "If removal contaminates your skin or surroundings, correct it according to the taught infection-control procedure.",
+    "supplies": "Worn gloves, designated waste container, handwashing supplies",
+    "exam": false
+  },
+  {
+    "track": "hca",
+    "key": "ppe",
+    "title": "Use Personal Protective Equipment",
+    "number": null,
+    "page": 2,
+    "diagram": "ppe",
+    "steps": [
+      "Check the task’s expected exposure and any transmission-based precautions to select gown, gloves, mask/respirator, and eye protection as required.",
+      "Perform hand hygiene and inspect the PPE before use.",
+      "For the CDC example donning sequence, put on the gown, then mask or respirator, then eye protection, then gloves.",
+      "Fasten items securely; glove cuffs cover gown cuffs. Use a respirator only with the required training and fit procedures.",
+      "During care, avoid touching your face or clean unrelated surfaces with contaminated PPE.",
+      "For the CDC example removal sequence, remove gloves, eye protection, gown, and mask/respirator by the clean surfaces or straps as taught. Some protocols remove gown and gloves together.",
+      "Discard or reprocess each item as required and perform hand hygiene. If contamination occurs between removals, clean hands immediately.",
+      "Use the exact sequence and location required by the setting’s precautions; the DSHS guide refers learners to current CDC instruction."
+    ],
+    "focus": [
+      "Select PPE for the exposure",
+      "Put on; protect clothing + face",
+      "Remove by clean areas; hand hygiene"
+    ],
+    "safety": "This is HCA training support. Do not apply the CNA gown-and-gloves test sequence to every isolation situation.",
+    "supplies": "Task-specific PPE, disposal/reprocessing containers",
+    "exam": false
+  },
+  {
+    "track": "hca",
+    "key": "walking",
+    "title": "Assist a Client to Walk",
+    "number": null,
+    "page": 2,
+    "diagram": "walking",
+    "steps": [
+      "Use S.W.I.P.E.S. and common care practices. In the HCA exam, the client begins seated and needs standby assistance without an assistive device.",
+      "Face the client, help fasten non-skid footwear, and explain the walking destination.",
+      "Position feet flat and knees at approximately 90 degrees. Cue a forward lean and pushing up with the arms to stand.",
+      "Support the arm, back, or waist as taught during standing. In actual care, use a belt or device only when the plan requires it.",
+      "Ask about comfort after standing and while walking.",
+      "Walk slightly behind and to one side, on the weaker side if applicable, for the required distance.",
+      "Before sitting, cue the client to center the backs of the legs against the chair and reach for the armrests.",
+      "Support a controlled sitting movement and leave the hips against the chair back.",
+      "Check comfort and items within reach; wash hands."
+    ],
+    "focus": [
+      "Begin seated; non-skid shoes",
+      "Standby walking assistance",
+      "Reach for chair; sit safely"
+    ],
+    "safety": "HCA exam walking is not the CNA belt-walking skill. In actual care, follow assigned devices and assistance; stop for dizziness or instability.",
+    "supplies": "Transfer belt, non-skid footwear, clear walking route",
+    "exam": true
+  },
+  {
+    "track": "hca",
+    "key": "wheelchair-transfer",
+    "title": "Transfer from Bed to Chair or Wheelchair",
+    "number": null,
+    "page": "2–3",
+    "diagram": "transfer",
+    "steps": [
+      "Use S.W.I.P.E.S. and check the prescribed transfer. For the HCA exam, the client begins lying in bed, can stand, cannot walk, and uses a transfer belt.",
+      "Place the wheelchair close for the taught pivot; lock wheels and remove or swing away footrests.",
+      "Assist rolling and sitting at the bed edge with support at the shoulders/back and hips.",
+      "Apply non-skid footwear and place feet flat on the floor.",
+      "Fit the belt over clothing with room for only a flat hand between belt and body.",
+      "Face the client, brace the lower limb as taught, grasp the belt at the sides/back, and cue standing.",
+      "Turn the standing client so the backs of the legs are centered against the seat.",
+      "Ask the client to reach for the armrests and lower them gently into the chair.",
+      "Position hips against the seat back, check alignment, remove the belt, and support feet on footrests.",
+      "Leave chair brakes as required by safety and the care plan, put items within reach, and wash hands."
+    ],
+    "focus": [
+      "Lock wheels + clear footrests",
+      "Flat-hand belt fit; cue stand",
+      "Reach for armrests; lower gently"
+    ],
+    "safety": "This manual transfer applies to the stated scenario only. Use prescribed lifts or extra helpers for clients who cannot safely bear weight or pivot.",
+    "supplies": "Wheelchair, transfer belt, shoes, bed, privacy supplies",
+    "exam": true
+  },
+  {
+    "track": "hca",
+    "key": "side-position",
+    "title": "Turn and Position a Client in Bed",
+    "number": null,
+    "page": 3,
+    "diagram": "position",
+    "steps": [
+      "Use S.W.I.P.E.S. and check movement restrictions and assistance needs. Lower the head of the bed as instructed.",
+      "Stand opposite the intended turning direction and ask the client to move toward you.",
+      "If help is needed, use the taught technique to align and move the head/shoulders, trunk/hips, and legs so there is room for the turn.",
+      "Move to the turning side. Prepare the arm across the chest and legs as taught for the turn.",
+      "Support at the shoulder and hip and roll gently toward you, keeping the client a safe distance from the bed edge.",
+      "Support the head and align the shoulder so the lower arm is not trapped.",
+      "Place a pillow behind the back and support the top arm.",
+      "Bend and support the top knee/leg, maintain hip alignment, and keep knees and ankles separated.",
+      "Avoid direct pressure on the hipbone. Cover the client, check comfort and access to help, remove gloves if used, and wash hands."
+    ],
+    "focus": [
+      "Slow supported roll",
+      "Head + back + upper arm supported",
+      "Separate knees + ankles"
+    ],
+    "safety": "Follow the individualized repositioning and assistance plan. The HCA sequence differs from the CNA test instruction about raising a side rail.",
+    "supplies": "Pillows/support devices, bed, privacy supplies",
+    "exam": true
+  },
+  {
+    "track": "hca",
+    "key": "mouth-care",
+    "title": "Mouth / Oral Care",
+    "number": null,
+    "page": 4,
+    "diagram": "oral",
+    "steps": [
+      "Use S.W.I.P.E.S., check the oral-care plan, and ask about mouth pain.",
+      "Ensure an upright position; the HCA exam client sits at a table.",
+      "Wash hands, put on gloves, and offer a towel to protect the chest.",
+      "Moisten the toothbrush and apply toothpaste.",
+      "Gently brush all tooth surfaces; offer to brush the tongue.",
+      "Offer clean water to rinse and hold a basin near the chin to catch it, if this is safe under the plan.",
+      "Pat the lips and face dry and remove the protective towel.",
+      "Rinse and dry the basin and rinse the brush before storing. Dispose of used linen/trash appropriately.",
+      "Remove gloves without contamination, wash hands, and leave the client comfortable with items accessible."
+    ],
+    "focus": [
+      "Upright before care",
+      "Gentle brushing; all surfaces",
+      "Hold basin for rinsing"
+    ],
+    "safety": "Use the prescribed oral-care method if the client cannot safely rinse or swallow. Report pain or mouth changes.",
+    "supplies": "Toothbrush, toothpaste, water cup, emesis basin, towel, gloves",
+    "exam": true
+  },
+  {
+    "track": "hca",
+    "key": "dentures",
+    "title": "Clean and Store Dentures",
+    "number": null,
+    "page": 4,
+    "diagram": "dentures",
+    "steps": [
+      "Use S.W.I.P.E.S. and put on gloves. Prepare a protected sink or lined basin.",
+      "Prevent dentures from falling onto a hard surface or resting on contaminated surfaces.",
+      "Ask the client to remove dentures if able. If authorized help is needed, remove the lower denture before the upper one using the taught method.",
+      "Rinse in cool running water, apply the assigned cleaning product, and gently brush every surface.",
+      "Rinse all surfaces thoroughly in cool water.",
+      "Assist with replacing or storing the dentures according to the plan.",
+      "Rinse the cup before storage and use the instructed cool water or solution.",
+      "Clean up, dispose of soiled items, remove gloves, and wash hands."
+    ],
+    "focus": [
+      "Protect against drops",
+      "Brush every surface",
+      "Rinse + covered storage"
+    ],
+    "safety": "This is on the DSHS training checklist; it is not a separately listed skill on the currently linked Prometric HCA exam checklist. Avoid hot water.",
+    "supplies": "Dentures, denture brush, denture cleaning product, cup and lid, sink liner, gloves",
+    "exam": false
+  },
+  {
+    "track": "hca",
+    "key": "fingernails",
+    "title": "Fingernail and Hand Care",
+    "number": null,
+    "page": "4–5",
+    "diagram": "nails",
+    "steps": [
+      "Use S.W.I.P.E.S.; check the care plan and any diabetes, circulation, skin, or nail restrictions. Wash hands and put on gloves.",
+      "Prepare water at a safe, comfortable temperature and ask the client to confirm comfort.",
+      "Support the hand at a comfortable level and soak the fingers.",
+      "Pat the hand dry, including between fingers, before cleaning or shaping nails.",
+      "When authorized and not contraindicated, gently clean under nails with an orange stick, wiping it on a towel between nails.",
+      "Shape gently with the file or emery board, following the taught direction without digging deeply into corners.",
+      "Leave tips smooth and do not clip cuticles.",
+      "Offer lotion, clean and store the basin/equipment, dispose of linen/trash, and leave the table dry.",
+      "Remove gloves safely and wash hands."
+    ],
+    "focus": [
+      "Check restrictions first",
+      "Soak; pat dry",
+      "Clean + file gently"
+    ],
+    "safety": "DSHS says not to use an orange stick on the fingernails of a client with diabetes or circulation problems. Do not cut cuticles.",
+    "supplies": "Gloves, bowl, comfortable water, towel, orange stick if authorized, emery board, lotion",
+    "exam": true
+  },
+  {
+    "track": "hca",
+    "key": "foot-care",
+    "title": "Foot and Toenail Care",
+    "number": null,
+    "page": 5,
+    "diagram": "foot",
+    "steps": [
+      "Use S.W.I.P.E.S., check the care plan and diabetes/circulation restrictions, wash hands, and put on gloves.",
+      "Inspect the foot, heel, and between toes. Ask about pain or sensitivity before starting.",
+      "Prepare adequate safe-temperature water and ask the client to confirm comfort before submerging the foot.",
+      "Support the foot and ankle. After soaking, wash the whole foot and toe spaces with soap on the cloth, keeping rinse water soap-free or using separate basins.",
+      "Rinse all soap away and pat dry thoroughly, especially between toes, before nail care.",
+      "If authorized and not contraindicated, gently clean under nails with an orange stick, wiping it between nails.",
+      "File toenails straight across with an emery board; leave smooth edges and do not clip cuticles or dig into corners.",
+      "Offer lotion to the foot but keep it out of toe spaces; remove excess and help replace socks and shoes.",
+      "Clean/store the equipment and leave the floor dry. Remove gloves and wash hands."
+    ],
+    "focus": [
+      "Inspect before soaking",
+      "Dry between toes",
+      "Straight-across filing; no toe-space lotion"
+    ],
+    "safety": "Unlike the CNA foot-care test, HCA foot care includes nail care. DSHS says not to use an orange stick on toenails for clients with diabetes or circulation problems.",
+    "supplies": "Basin, barrier, soap, cloths, towel, lotion, gloves",
+    "exam": true
+  },
+  {
+    "track": "hca",
+    "key": "nail-safety",
+    "title": "General Nail-Care Safety",
+    "number": null,
+    "page": 6,
+    "diagram": "nails",
+    "steps": [
+      "Check the individual care plan before any nail work.",
+      "Inspect hands and feet for redness, swelling, color/temperature changes, blisters, cracks, or cuts; report concerns.",
+      "Handle the hands and feet gently and follow directions for monitoring any minor injury.",
+      "Never dig around a nail with a sharp tool or cut deeply into the corners.",
+      "Leave nails smooth to reduce snagging and scratches.",
+      "Keep lotion out of toe spaces and use the assigned diabetes/circulation precautions."
+    ],
+    "focus": [
+      "Plan + skin check",
+      "No digging or deep corners",
+      "Smooth nails; dry toe spaces"
+    ],
+    "safety": "This is a DSHS training safety topic, not an additional exam procedure. Seek guidance for wounds, infection concerns, or contraindicated nail care.",
+    "supplies": "Care plan, appropriate inspection light",
+    "exam": false
+  },
+  {
+    "track": "hca",
+    "key": "dressing",
+    "title": "Assist a Client with a Weak Arm to Dress",
+    "number": null,
+    "page": 6,
+    "diagram": "dressing",
+    "steps": [
+      "Use S.W.I.P.E.S., provide privacy, and ask what the client wants to wear.",
+      "Encourage the client’s participation and support the body gently.",
+      "Put the shirt sleeve over the weak arm before the unaffected arm. Do not pull or overextend the weak limb.",
+      "Keep the client seated while guiding feet and legs into pants.",
+      "Provide the assigned support for standing while pulling up and securing pants.",
+      "Assist with socks and non-skid footwear while seated; leave socks smooth and shoes properly secured.",
+      "Check that garments are right side out, aligned, and fastened comfortably.",
+      "Restore comfort, privacy, and accessible items; wash hands."
+    ],
+    "focus": [
+      "Dress weak arm first",
+      "Sit for pants + footwear",
+      "Support when securing pants"
+    ],
+    "safety": "The HCA exam covers shirt, pants, socks, and shoes over the client actor’s own clothing. It is different from the CNA gown-to-shirt scenario.",
+    "supplies": "Client’s chosen clean shirt, linen container, privacy supplies",
+    "exam": true
+  },
+  {
+    "track": "hca",
+    "key": "stocking",
+    "title": "Put On a Knee-High Elastic Stocking",
+    "number": null,
+    "page": 6,
+    "diagram": "stocking",
+    "steps": [
+      "Use S.W.I.P.E.S. and confirm the assigned stocking. The HCA test client begins lying in bed.",
+      "Turn the stocking inside out to the heel pocket.",
+      "Support the leg and foot gently while placing the foot section over toes, foot, and heel.",
+      "Align the toes and heel with the product design without forcing joints.",
+      "Ease the stocking up to the knee.",
+      "Smooth away twists and wrinkles and leave adequate space at the toe area.",
+      "Check comfort and safe positioning, leave needed items within reach, and wash hands."
+    ],
+    "focus": [
+      "Turn to the heel",
+      "Align toe + heel",
+      "Smooth without twists"
+    ],
+    "safety": "Do not force a painful joint or apply an unassigned compression product. Report skin, circulation, or comfort concerns.",
+    "supplies": "Assigned knee-high elastic stocking, privacy screen",
+    "exam": true
+  },
+  {
+    "track": "hca",
+    "key": "shoulder-rom",
+    "title": "Passive ROM: One Shoulder",
+    "number": null,
+    "page": "6–7",
+    "diagram": "arm-rom",
+    "steps": [
+      "Use S.W.I.P.E.S. and check the assigned movement plan. Ask the client to report discomfort; the test begins with the client lying in bed.",
+      "Support beneath the elbow and wrist for each movement.",
+      "Raise the straightened arm toward the ceiling and head of bed, then return to the bed. Perform at least 3 repetitions unless pain occurs.",
+      "Move the straightened arm away from the side toward the head of bed and return toward the body’s midline. Perform at least 3 repetitions unless pain occurs.",
+      "For the assigned rotation, keep the bent elbow at shoulder level and gently rotate the forearm toward the head of bed and back toward the hip. Perform at least 3 repetitions unless pain occurs.",
+      "Ask about comfort throughout. Move slowly and smoothly to the permitted range; stop for pain and never force resistance.",
+      "Restore support and comfort, place items within reach, and wash hands."
+    ],
+    "focus": [
+      "Support elbow + wrist",
+      "Raise + return; out + return",
+      "HCA also includes rotation"
+    ],
+    "safety": "HCA’s exam checklist combines shoulder, knee, and ankle exercises on one side. This page teaches the shoulder component; review the combined HCA guide as well.",
+    "supplies": "Bed, privacy supplies, assigned movement instructions",
+    "exam": true
+  },
+  {
+    "track": "hca",
+    "key": "knee-ankle-rom",
+    "title": "Passive ROM: One Knee and Ankle",
+    "number": null,
+    "page": 7,
+    "diagram": "leg-rom",
+    "steps": [
+      "Use S.W.I.P.E.S. and review assigned movements and restrictions. The test client begins lying in bed.",
+      "Support the leg at the knee and ankle.",
+      "Slowly bend the knee to the permitted range and straighten it toward the bed. Complete at least 3 repetitions unless pain occurs.",
+      "Ask about comfort and stop for pain; do not force movement past resistance.",
+      "Support the ankle and foot for the ankle movements.",
+      "Move the foot toward the leg, then point it toward the foot of the bed. Complete 3 gentle repetitions unless pain occurs.",
+      "Leave the client supported and comfortable, ensure accessible items, and wash hands."
+    ],
+    "focus": [
+      "Support knee + ankle",
+      "Bend → straighten",
+      "Toes up → toes down"
+    ],
+    "safety": "These are components of the combined HCA shoulder/knee/ankle exam skill. Follow the individual exercise plan in actual care.",
+    "supplies": "Bed, privacy screen, assigned movement instructions",
+    "exam": true
+  },
+  {
+    "track": "hca",
+    "key": "combined-rom",
+    "title": "Combined HCA ROM: Shoulder, Knee and Ankle",
+    "number": null,
+    "page": "6–7",
+    "diagram": "rom",
+    "steps": [
+      "Use S.W.I.P.E.S. and confirm instructions for one side of the body. Ask the client to report pain before beginning.",
+      "Support the elbow and wrist. Perform shoulder flexion/extension for 3 repetitions unless pain occurs.",
+      "With the same support, perform shoulder abduction/adduction for 3 repetitions unless pain occurs.",
+      "Support the bent arm in the taught position and perform shoulder rotation for 3 repetitions unless pain occurs.",
+      "Support the knee and ankle; bend and straighten the knee for 3 repetitions unless pain occurs.",
+      "Support the ankle and foot; move toes toward the leg and then down toward the foot of bed for 3 repetitions unless pain occurs.",
+      "Move gently, slowly, and smoothly, checking comfort throughout and stopping for pain or unsafe resistance.",
+      "Restore comfortable support and items within reach; wash hands."
+    ],
+    "focus": [
+      "Shoulder: 3 movement patterns",
+      "Knee: bend + straighten",
+      "Ankle: toes up + down"
+    ],
+    "safety": "Use the separate shoulder and knee/ankle guides to learn the components. The currently linked Prometric checklist evaluates them together as one skill.",
+    "supplies": "Bed, privacy supplies, assigned exercise plan",
+    "exam": true
+  },
+  {
+    "track": "hca",
+    "key": "feeding",
+    "title": "Assist a Client to Eat",
+    "number": null,
+    "page": 7,
+    "diagram": "feeding",
+    "steps": [
+      "Use S.W.I.P.E.S. and confirm the correct meal and diet/texture/fluid instructions.",
+      "Position the client upright in the chair before assistance. Offer a clothing protector.",
+      "Sit at eye level and offer food in small bites, alternating foods or asking the client’s preference.",
+      "Wait until the mouth is empty and swallowing is complete before another bite or sip.",
+      "Offer the assigned beverage during the meal and engage respectfully in conversation.",
+      "Watch for difficulty swallowing, coughing, pocketing, or distress; pause unsafe feeding and obtain help.",
+      "Wipe the mouth and hands as needed and at the meal’s end.",
+      "Remove the clothing protector and leftovers, dispose of items correctly, and leave the table clean and dry.",
+      "Leave the client comfortable with accessible items and wash hands."
+    ],
+    "focus": [
+      "Upright before feeding",
+      "Small bite; wait for swallowing",
+      "Remain upright afterward"
+    ],
+    "safety": "The HCA exam client sits at a table. Follow the individualized eating plan, never force food, and use your emergency training for choking.",
+    "supplies": "Correct labeled meal tray, spoon, approved beverage, hand wipes, chair",
+    "exam": true
+  },
+  {
+    "track": "hca",
+    "key": "bed-bath",
+    "title": "Assist with a Bed Bath",
+    "number": null,
+    "page": "7–8",
+    "diagram": "bath",
+    "steps": [
+      "Use S.W.I.P.E.S. and put on gloves. Replace top bedding with a bath blanket or sheet to preserve covering while removing sleepwear.",
+      "Check that water is safe and comfortable. Keep clean rinse water soap-free or use separate wash/rinse basins; replace cool, soapy, or dirty water.",
+      "Support the head/neck with a dry towel. Use a soap-free wet cloth for eyes, inner to outer corner with a clean area for each eye.",
+      "Wash the rest of the face, ears, and neck; use soap according to preference, then rinse and pat dry.",
+      "Expose one arm at a time over a towel, support beneath the elbow, and wash, rinse, and dry arm, shoulder, underarm, and hand. Repeat on the other side.",
+      "Wash, rinse, and dry the chest and abdomen while minimizing exposure.",
+      "Expose and support one leg at a time over a towel; wash, rinse, and dry the leg and foot, including toe spaces. Repeat on the other side.",
+      "Assist a safe turn onto the side. Wash, rinse, and pat dry the back and buttocks.",
+      "Return to the back and support independent perineal care if appropriate; otherwise use the separate perineal-care guide.",
+      "Leave the client clean, covered, dressed, and on dry bedding. Place soiled clothing/linen in the proper container.",
+      "Clean and sanitize basins according to protocol and store them. Remove gloves and wash hands."
+    ],
+    "focus": [
+      "Cover; wash one area at a time",
+      "Clean eyes first; no soap",
+      "Rinse + pat dry; change wet linen"
+    ],
+    "safety": "Full bed bathing appears in DSHS training. It is not separately listed on the currently linked Prometric HCA exam checklist; the CNA test bath is modified.",
+    "supplies": "Basin, comfortable water, soap, washcloths, towels, gloves, clean gown, linen container",
+    "exam": false
+  },
+  {
+    "track": "hca",
+    "key": "perineal",
+    "title": "Assist with Perineal Care",
+    "number": null,
+    "page": 8,
+    "diagram": "perineal",
+    "steps": [
+      "Use S.W.I.P.E.S. and confirm safe, comfortable water. Wear gloves for care, equipment cleaning, and soiled linen.",
+      "Protect bedding with a towel or bed pad and uncover only the needed area.",
+      "Put soap on the wet cloth rather than the rinse basin, or use separate wash and rinse water.",
+      "Gently wash the perineal area front to back, using a clean part of the cloth for each stroke and including folds and groin as taught.",
+      "Rinse front to back with a clean soap-free cloth area for every stroke.",
+      "Pat dry front to back.",
+      "Assist a safe side turn away from the bed edge. Wash, rinse, and pat dry buttocks and peri-anal area front to back with clean cloth areas.",
+      "Replace wet pads/sheets and cover the client with clean dry bedding.",
+      "Clean, rinse, dry, and store the basin; dispose of soiled linen/trash appropriately.",
+      "Remove gloves without contamination, wash hands, and restore comfort and accessible items."
+    ],
+    "focus": [
+      "Front → back",
+      "Fresh cloth area each stroke",
+      "Genital area before rectal area"
+    ],
+    "safety": "The HCA test uses a female mannequin and soap and water, not wipes. Preserve privacy and never return from the rectal area toward the genital area with a soiled cloth.",
+    "supplies": "Gloves, soap, basin, clean cloths, towel, linen protector, privacy supplies",
+    "exam": true
+  },
+  {
+    "track": "hca",
+    "key": "catheter",
+    "title": "Care for an Inserted Urinary Catheter",
+    "number": null,
+    "page": 9,
+    "diagram": "catheter",
+    "steps": [
+      "Use S.W.I.P.E.S. and verify assigned care. Check water safety and comfort and prepare soap-free rinse water.",
+      "Put on gloves before touching the catheter, tubing, bag, or cleansing area. Place a protective towel/pad under tubing.",
+      "Expose only the necessary area and keep the client safely away from the edge if turned.",
+      "Hold the catheter near its entry opening to prevent tugging.",
+      "With soap on a wet cloth, wash at least 4 inches of catheter away from the opening in one direction, changing the cloth area for each stroke.",
+      "Use a different clean wet cloth to rinse the same length away from the opening, using clean areas per stroke.",
+      "Pat wet skin dry and leave bedding and clothing dry.",
+      "Check tubing is free of kinks and the drainage bag stays below bladder level throughout and after care.",
+      "Cover the client, clean/store equipment, dispose of soiled items, remove gloves safely, and wash hands."
+    ],
+    "focus": [
+      "Support catheter; clean away",
+      "At least 4 inches; clean cloth areas",
+      "Bag below bladder; no kinks"
+    ],
+    "safety": "This concerns hygiene around an already inserted catheter. It does not authorize insertion, disconnection, irrigation, removal, or system alteration.",
+    "supplies": "Gloves, basin, soap, clean cloths, towel, linen protector, privacy supplies",
+    "exam": true
+  },
+  {
+    "track": "hca",
+    "key": "external-catheter",
+    "title": "External (Condom) Catheter Care",
+    "number": null,
+    "page": 9,
+    "diagram": "catheter",
+    "steps": [
+      "Confirm the individual plan, your authorization/training, and the specific product’s instructions before touching equipment.",
+      "Use S.W.I.P.E.S., wash hands, put on gloves, and expose only the necessary area.",
+      "Clean and dry the skin using the taught method. Manage hair only as instructed without injuring skin.",
+      "Inspect for sores, raw areas, or other skin problems. Do not apply over damaged skin; report the concern.",
+      "Apply the product’s adhesive only as directed. Products vary; do not substitute a generic adhesive technique.",
+      "Apply the correctly sized device without twisting or constricting and with the spacing specified by its instructions.",
+      "Connect and secure tubing according to the plan, avoiding tension or kinks, with the drainage bag below bladder level.",
+      "Restore covering, check skin and comfort, remove gloves, and wash hands. Document/report as required."
+    ],
+    "focus": [
+      "Check product + authorization",
+      "Inspect clean dry skin",
+      "No constriction; drainage below bladder"
+    ],
+    "safety": "DSHS marks this item “pending review, demonstrate if applicable.” This guide is conditional product-based training support, not a current HCA exam checklist. Obtain current instructor direction.",
+    "supplies": "Assigned external catheter, manufacturer instructions, gloves, cleaning supplies",
+    "exam": false
+  },
+  {
+    "track": "hca",
+    "key": "medication",
+    "title": "Medication Assistance",
+    "number": null,
+    "page": 10,
+    "diagram": "medication",
+    "steps": [
+      "Use S.W.I.P.E.S. and confirm this is authorized assistance with self-administration, not an unassigned administration task.",
+      "Check the medication schedule and remind the client that the prescribed dose is due.",
+      "Choose the correct container labeled for the client and verify medication, client, amount, route, and time against the instructions.",
+      "Open the container and recheck the label/required rights before preparing assistance.",
+      "Pour the required pills into the cap without touching them, then from the cap into the client’s hand.",
+      "Cue the client to take the pills themself. Do not put pills into their mouth, tip their hand, or control their hand with yours.",
+      "Offer the instructed fluid for oral medication, within the client’s fluid/swallowing plan, and observe or ask whether it was swallowed.",
+      "Close and return the container to its assigned storage and recheck the required rights.",
+      "Document whether medication was taken or declined, report concerns, and wash hands."
+    ],
+    "focus": [
+      "Check label + five rights",
+      "Cap → client’s hand",
+      "Client takes it; observe + document"
+    ],
+    "safety": "Do not alter medication, dose, timing, or route. Get guidance for refusal, missing directions, an error, or inability to self-administer.",
+    "supplies": "Labeled medication container, schedule, instructed fluid, documentation supplies",
+    "exam": true
+  },
+  {
+    "track": "hca",
+    "key": "bedpan",
+    "title": "Assist with Use of a Bedpan",
+    "number": null,
+    "page": 10,
+    "diagram": "bedpan",
+    "steps": [
+      "Use S.W.I.P.E.S. and lower the head of the bed before placement, as allowed by the plan.",
+      "Put on gloves. For a standard bedpan, align the wider end beneath the buttocks; a fracture pan’s handle faces the foot of the bed.",
+      "Cue bending knees and lifting hips if the client can participate, and use the taught placement assistance.",
+      "Raise the head of the bed after placement. Put tissue within reach, cover the client, and ask them to signal when finished.",
+      "Maintain the supervision required by the care plan and appropriate glove/hand hygiene between tasks.",
+      "Lower the head before removal and use clean gloves to remove the pan.",
+      "Empty contents into the toilet and provide needed hygiene using the perineal-care guide.",
+      "Clean and sanitize equipment per protocol and store it appropriately.",
+      "Remove gloves, wash hands, and leave the client comfortable with items/access to help available."
+    ],
+    "focus": [
+      "Lower head before placement",
+      "Tissue + wipe + call signal",
+      "New gloves before removal"
+    ],
+    "safety": "Bedpan assistance is a DSHS training skill, not separately listed on the currently linked Prometric HCA exam checklist. Follow positioning and supervision needs.",
+    "supplies": "Bedpan, gloves, tissue, hand wipe, privacy supplies",
+    "exam": false
+  },
+  {
+    "track": "hca",
+    "key": "shaving",
+    "title": "Shave with a Safety Razor",
+    "number": null,
+    "page": 10,
+    "diagram": "shaving",
+    "steps": [
+      "Use S.W.I.P.E.S. and check the care plan for bleeding, skin, and razor restrictions. Use the prescribed shaving method.",
+      "Put on gloves and ask about dentures. If worn, ensure dentures are in place for the taught face support.",
+      "Wash the face with a warm wet cloth and apply shaving lather.",
+      "Hold the razor securely and gently hold skin taut with the free hand.",
+      "Use smooth, gentle strokes in the direction of hair growth, rinsing the razor in warm water between strokes.",
+      "Shave the sides first, then carefully address the nose/mouth area as taught.",
+      "Wash, rinse, and dry the face; check comfort and skin condition.",
+      "Clean/store equipment and dispose of sharps as required. Remove gloves and wash hands."
+    ],
+    "focus": [
+      "Check razor restrictions",
+      "With the direction of growth",
+      "Rinse razor between strokes"
+    ],
+    "safety": "DSHS lists this as training support rather than a separate exam skill. If a safety razor is contraindicated, use the assigned alternative and ask for guidance.",
+    "supplies": "Assigned safety razor, lather, warm water, cloth, towel, gloves",
+    "exam": false
+  }
+]
